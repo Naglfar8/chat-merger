@@ -1,0 +1,13 @@
+{
+    "name": "Chat Merger",
+    "description": "An extension for merging multiple chats for watching dualstreaming more easily",
+    "version": "1.0",
+    "manifest_version": 3,
+    "action": {
+        "default_popup": "hello.html",
+        "default_icon": "extension.png"
+    },
+    "permissions": [
+        "storage"
+    ]
+}
